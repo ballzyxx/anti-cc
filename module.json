@@ -1,7 +1,7 @@
 {
     "disableAutoUpdate": false,
     "name": "anti-cc",
-    "version": "2.1",
+    "version": "2.0",
     "author": "ballzyxx",
     "description": "Prevents you from getting knocked down / knocked up in PVP + PVE.",
     "servers": [
