@@ -1,0 +1,16 @@
+{
+    "disableAutoUpdate": false,
+    "name": "anti-cc",
+    "version": "2.0",
+    "author": "melaxrinos199291",
+    "description": "Prevents you from getting knocked down / knocked up in PVP + PVE.",
+    "servers": [
+        "https://cdn.jsdelivr.net/gh/melaxrinos199291/anti-cc@main/"
+    ],
+    "options": {
+        "niceName": "anti-cc",
+        "settingsVersion": 1,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js"
+    }
+}
